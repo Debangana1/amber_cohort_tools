@@ -1,0 +1,15 @@
+# generated outputs
+cohort_runs/
+sobol_runs/
+runs/
+DataOutput/
+Plots/
+*.npy
+*.npz
+
+# python cache
+__pycache__/
+*.pyc
+
+# mac junk
+.DS_Store
